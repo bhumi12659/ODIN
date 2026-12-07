@@ -2,7 +2,7 @@
 ### Smart India Hackathon Problem Statement: SIH26117
 **Organization:** Mangalore Refinery and Petrochemicals Limited (MRPL) — Ministry of Petroleum & Natural Gas (MoPNG)  
 **Project Title:** Sovereign On-Premise Agentic AI Workbench using Open-Weight Multimodal LLMs for Confidential Industrial Operations  
-**GitHub Repository:** [https://github.com/Vinayak0928/odin.git](https://github.com/Vinayak0928/odin.git)
+**GitHub Repository:** [(https://github.com/bhumi12659/ODIN)]
 
 ---
 
